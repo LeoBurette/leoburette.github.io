@@ -21,8 +21,8 @@
   },
   "hero": {
     "eyebrow": {
-      "fr": "Ingénieur informatique — Antibes, France",
-      "en": "Software engineer — Antibes, France"
+      "fr": "Ingénieur logiciel, développeur back-end — Antibes, France",
+      "en": "Software engineer, backend developer — Antibes, France"
     },
     "title": {
       "fr": "Développeur par métier, <span class=\"accent\">polyvalent par nature.</span>",
@@ -110,8 +110,8 @@
         "en": "Taking over back-office tasks: capacity management and SII ↔ Airbus synchronisation meetings."
       },
       "bullet5": {
-        "fr": "Usage quotidien de Gemini CLI en mode agentique.",
-        "en": "Daily use of Gemini CLI in agentic mode."
+        "fr": "Usage quotidien de Gemini CLI puis de Claude Code en mode agentique.",
+        "en": "Daily use of Gemini CLI, then Claude Code, in agentic mode."
       },
       "tag1": {
         "fr": "Go",
@@ -387,8 +387,8 @@
   },
   "footer": {
     "role": {
-      "fr": "Ingénieur informatique, architecte logiciel",
-      "en": "Software engineer, software architect"
+      "fr": "Ingénieur logiciel, développeur back-end",
+      "en": "Software engineer, backend developer"
     },
     "email": {
       "fr": "E-mail",
@@ -401,16 +401,16 @@
   },
   "meta": {
     "title": {
-      "fr": "Léo Burette — Ingénieur informatique, architecte logiciel | Antibes",
-      "en": "Léo Burette — Software engineer, software architect | Antibes"
+      "fr": "Léo Burette — Ingénieur logiciel, développeur back-end, architecte logiciel | Antibes",
+      "en": "Léo Burette — Software engineer, backend developer, software architect | Antibes"
     },
     "titleShort": {
-      "fr": "Léo Burette — Ingénieur informatique, architecte logiciel",
-      "en": "Léo Burette — Software engineer, software architect"
+      "fr": "Léo Burette — Ingénieur logiciel, développeur back-end, architecte logiciel",
+      "en": "Léo Burette — Software engineer, backend developer, software architect"
     },
     "description": {
-      "fr": "Léo Burette, ingénieur informatique et architecte logiciel à Antibes. Sept ans d’expérience en C++/Qt, micro-services et cloud natif (Go, Kubernetes) chez QuantifiCare et SII pour Airbus Defence and Space.",
-      "en": "Léo Burette, software engineer and software architect in Antibes. Seven years of experience in C++/Qt, micro-services and cloud-native systems (Go, Kubernetes) at QuantifiCare and SII for Airbus Defence and Space."
+      "fr": "Léo Burette, ingénieur logiciel, développeur back-end et architecte logiciel à Antibes. Sept ans d’expérience en C++/Qt, micro-services et cloud natif (Go, Kubernetes) chez QuantifiCare et SII pour Airbus Defence and Space.",
+      "en": "Léo Burette, software engineer, backend developer and software architect in Antibes. Seven years of experience in C++/Qt, micro-services and cloud-native systems (Go, Kubernetes) at QuantifiCare and SII for Airbus Defence and Space."
     },
     "portraitAlt": {
       "fr": "Portrait de Léo Burette",

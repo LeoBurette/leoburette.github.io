@@ -25,10 +25,10 @@
    "enlen": 9
   },
   "hero.eyebrow": {
-   "fr": "c4adac16256969f838c98af3a80b8928d7c18e9e",
-   "en": "17708aad522dcd54e0c4ab34344b0c1011bcdf57",
-   "frlen": 40,
-   "enlen": 35
+   "fr": "3df303e29465a87bc2e8c5f07edb6fd9dfa981b4",
+   "en": "f0c4c5469bc8d5401bf0459204e3c12cc7bb1932",
+   "frlen": 58,
+   "enlen": 54
   },
   "hero.title": {
    "fr": "57aee0d8c17ffd00f13d8810bde4684fa792860d",
@@ -151,10 +151,10 @@
    "enlen": 93
   },
   "parcours.sii.bullet5": {
-   "fr": "0b0bb40f6e9ddac5ca3b9d8eb0896b78dda027cb",
-   "en": "7e6a3160c409eae8091b3a4de2673ecde8f9c3b2",
-   "frlen": 48,
-   "enlen": 40
+   "fr": "15589eaf60e1c33792e63bc64e4f1a4d820e43c4",
+   "en": "ffa46c689e081ba768cd9db8b1ea119dd816b111",
+   "frlen": 68,
+   "enlen": 59
   },
   "parcours.sii.tag1": {
    "fr": "2e0b45f2a456e8db55f08d7b65e87593a3e9a140",
@@ -529,10 +529,10 @@
    "enlen": 4
   },
   "footer.role": {
-   "fr": "c3417c144df149fc96da099a2a433632eef01852",
-   "en": "0e65e6dc20046f87818d6b6f5dc14058e5a0e59b",
-   "frlen": 43,
-   "enlen": 37
+   "fr": "5f5ce731bf003be5c05dd2f22d63e2cdd09e4a98",
+   "en": "8b150e498feb61ab01c9d35b873f9ea42ded7903",
+   "frlen": 40,
+   "enlen": 36
   },
   "footer.email": {
    "fr": "0d01e2e86669e98441ab4dce5520696c318b7098",
@@ -547,22 +547,22 @@
    "enlen": 5
   },
   "meta.title": {
-   "fr": "74c50d6bb66271db2bb8a6805eaefada1f238690",
-   "en": "19d72d64b00970e9e52307d93f2c581267ce3ad6",
-   "frlen": 67,
-   "enlen": 61
+   "fr": "04f3d48f03a6671362b5a7a668c3cfc522d91cf6",
+   "en": "2da971a2ed0db2dd4e44655944b2bef9b8db674a",
+   "frlen": 85,
+   "enlen": 80
   },
   "meta.titleShort": {
-   "fr": "f96e315d30c69208dfb7668d3d2e9da8cc3d936d",
-   "en": "88b7f7af6c833a62ed0d710c983c93c01ea15f8b",
-   "frlen": 57,
-   "enlen": 51
+   "fr": "2621f697852d838d00f0edd5e0315f3d3ff18977",
+   "en": "5a01c18ccb46777f6583928789718ed7fca83e2e",
+   "frlen": 75,
+   "enlen": 70
   },
   "meta.description": {
-   "fr": "007b32e79314fca229896ef0be206db09e890168",
-   "en": "a78f26b0e07a6c6f2dd24405b26c1cd57af6b1da",
-   "frlen": 205,
-   "enlen": 213
+   "fr": "15c0a01ac506bb9d4ca88a388a263e7b45cbfeb8",
+   "en": "545ad6df51b9302e61e7513b0abfc1b82ac0d34a",
+   "frlen": 223,
+   "enlen": 232
   },
   "meta.portraitAlt": {
    "fr": "e94d81d2373984c8faa9f500f73f06b71aa665de",
